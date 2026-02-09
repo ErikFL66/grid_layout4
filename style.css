@@ -7,6 +7,11 @@ img {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 10px;
+
+    .billede {
+      grid-column: 2 / span 1;
+      grid-row: 1 / span 1;
+    }
   }
   .grid_1_1 {
     display: grid;
