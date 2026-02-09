@@ -1,0 +1,16 @@
+img {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .grid_2_1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+  }
+  .grid_1_1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+}
